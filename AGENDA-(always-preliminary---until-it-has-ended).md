@@ -10,7 +10,7 @@ Welcome to the 17Dec15UnConference wiki!
 
 13:00 LUNCH BREAK
 
-14:00 [Discussion: Lessons learened fom openETCS@ITEA2: "Model based, Agile & open Source"](https://github.com/openETCS/17Dec15UnConference/issues/2)
+14:00 [Discussion: Lessons learened fom openETCS@ITEA2 ...](https://github.com/openETCS/17Dec15UnConference/issues/2)
 
 15:00 
 
