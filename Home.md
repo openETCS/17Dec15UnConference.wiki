@@ -16,6 +16,13 @@ If you are interested to contribute one way or the other, then please utilize ou
 
 https://github.com/openETCS/17Dec15UnConference
 
+Everyone can add a proposal for his or her own contribution just by opening an "issue" in the issue tracker. All you need to do is to sign up for GitHub with a name and an eMail address. We appreciate clear names instead of abbreviations or fake names, but that is up to you. 
+Do it here: https://github.com/openETCS/17Dec15UnConference/issues
+
+By adding an issue = contribution you have the opportunity to raise question, express your opinion or ask for others and so on.
+
+THE ONLY THING THAT WE ARE ASKING FOR: It needs to be linked to "openETCS" one way or the other.
+
 Mit freundlichen Grüßen / Kind regards,
 
 Klaus-Rüdiger Hase
