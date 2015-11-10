@@ -10,9 +10,9 @@ Welcome to the 17Dec15UnConference wiki!
 
 13:00 LUNCH BREAK
 
-14:00
+14:00 [Discussion: Lessons learened fom openETCS@ITEA2: "Model based, Agile & open Source"](https://github.com/openETCS/17Dec15UnConference/issues/2)
 
-15:00
+15:00 
 
 16:00
 
@@ -20,7 +20,7 @@ Welcome to the 17Dec15UnConference wiki!
 
 18:00 GET TOGETHER & DINNER
 
-Welcome to the 18Dec15UnConference wiki!
+Welcome to the 17Dec15UnConference 2nd day, which means 18Dec15UnConference:
 
 9:00
 
