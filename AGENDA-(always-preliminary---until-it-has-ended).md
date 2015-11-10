@@ -8,7 +8,7 @@ Welcome to the 17Dec15UnConference wiki!
 
 12:00
 
-13:00 LUNCH TIME
+13:00 LUNCH BREAK
 
 14:00
 
@@ -19,3 +19,15 @@ Welcome to the 17Dec15UnConference wiki!
 17:00
 
 18:00 GET TOGETHER & DINNER
+
+Welcome to the 18Dec15UnConference wiki!
+
+9:00
+
+10:00
+
+11:00
+
+12:00
+
+13:00 LUNCH BREAK
